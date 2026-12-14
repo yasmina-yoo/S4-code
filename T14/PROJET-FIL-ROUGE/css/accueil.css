@@ -1,0 +1,191 @@
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F8F5F0;
+    color: #252525;
+}
+
+header {
+    background-color: #17202A;
+    color: white;
+    padding: 15px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 22px;
+    color: #D4A373;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 13px;
+}
+
+.login, .signup {
+    text-decoration: none;
+    padding: 8px;
+    border-radius: 8px;
+    color: white;
+    font-size: 12px;
+}
+
+.login {
+    border: 1px solid white;
+}
+
+.signup, .discover {
+    background-color: #C18B63;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 9%;
+    gap: 30px;
+}
+
+.hero-text {
+    width: 50%;
+}
+
+.hero-text span {
+    background-color: #F0E2D3;
+    color: #A87952;
+    padding: 8px;
+    border-radius: 15px;
+    font-size: 12px;
+}
+
+h1 {
+    margin: 20px 0;
+    font-size: 32px;
+}
+
+h1 strong {
+    color: #C18B63;
+}
+
+.hero-text p {
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+.hero img {
+    width: 48%;
+    border-radius: 30px;
+}
+
+.discover {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 25px;
+    font-size: 13px;
+}
+
+.events {
+    padding: 30px 9%;
+    background-color: #FCFAF7;
+}
+
+.events h2 {
+    margin-bottom: 20px;
+}
+
+.cards {
+    display: flex;
+    gap: 15px;
+}
+
+.card {
+    background-color: white;
+    width: 25%;
+    border-radius: 12px;
+    overflow: hidden;
+    padding-bottom: 15px;
+}
+
+.card img {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+}
+
+.card h3, .card p, .card a {
+    margin: 10px;
+}
+
+.card h3 {
+    font-size: 14px;
+}
+
+.card p {
+    font-size: 11px;
+}
+
+.card a {
+    display: inline-block;
+    color: #252525;
+    text-decoration: none;
+    background-color: #F8F5F0;
+    padding: 8px;
+    border-radius: 15px;
+    font-size: 11px;
+}
+
+.steps {
+    text-align: center;
+    padding: 30px 9%;
+}
+
+.steps h2 {
+    margin-bottom: 10px;
+}
+
+.step-list {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 25px;
+    gap: 20px;
+}
+
+.step-list div {
+    width: 30%;
+}
+
+.step-list h3 {
+    font-size: 28px;
+}
+
+.step-list h4 {
+    margin: 10px 0;
+}
+
+.step-list p {
+    font-size: 12px;
+}
+
+footer {
+    background-color: #17202A;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer p {
+    font-size: 10px;
+}
