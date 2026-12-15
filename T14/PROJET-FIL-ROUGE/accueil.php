@@ -41,11 +41,13 @@
 
     <section class="events">
         <h2>Événements populaires</h2>
+
         <div class="cards">
 
              <?php foreach ($evenements as $evenement):?>
+
             <div class="card">
-                <img src= "<?=htmlspecialchars($evenement['image']) ?>" alt="Conférence">
+                <img src= "<?=htmlspecialchars($evenement['image']) ?>" alt="Événement">
                 <h3>
                     <?= htmlspecialchars($evenement ['titre'])?>
                 </h3>
