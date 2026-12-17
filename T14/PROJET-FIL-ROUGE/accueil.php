@@ -58,7 +58,7 @@
                     <?= htmlspecialchars($evenement ['ville'])?>
                 </p>
                 <?php if ($evenement['disponible'] == true ):?>
-                <a href="#">Voir les détails →</a>
+                <a href="detail.html">Voir les détails →</a>
                 <?php else :?>
                     <a href="#"> Inscriptions terminées</a>
 
